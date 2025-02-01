@@ -3,3 +3,4 @@
 
 # 개발
 - [워크 플로우](https://github.com/KNUT-Capstone-Design-team-1/wip-document/wiki/%EC%9B%8C%ED%81%AC-%ED%94%8C%EB%A1%9C%EC%9A%B0)
+- [Pull Request Template](https://github.com/KNUT-Capstone-Design-team-1/wip-document/wiki/Pull-Request-Template)
