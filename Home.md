@@ -1,3 +1,6 @@
+# 프로젝트 소개
+- [프로젝트 소개](https://github.com/KNUT-Capstone-Design-team-1/wip-document/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
+
 # 운영
 - [추상화 개념](https://github.com/KNUT-Capstone-Design-team-1/wip-document/wiki/%EC%B6%94%EC%83%81%ED%99%94-%EA%B0%9C%EB%85%90)
 - [릴리즈 노트](https://github.com/KNUT-Capstone-Design-team-1/wip-document/wiki/%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8)
